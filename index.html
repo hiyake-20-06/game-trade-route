@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Thương Lộ 3.0 — game kinh doanh lương thực, tửu lầu, tuyến Hồ thương và khế ước chi nhánh phong cách Đường triều, ba ô lưu, thành tựu xuyên ván, chơi offline trên trình duyệt.">
+  <title>Thương Lộ 3.0 · Lương thực · Tửu lầu · Khế ước chi nhánh</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-seal" aria-hidden="true">商</div>
+        <div class="brand-text">
+          <div class="brand-name">Thương Lộ</div>
+          <div class="brand-sub">Lương thực &amp; tửu lầu</div>
+        </div>
+      </div>
+      <nav id="nav" class="nav" aria-label="Điều hướng chính"></nav>
+      <div class="side-foot">
+        <button class="btn ghost small btn-block" data-action="goto-slots"><span class="side-han">匣</span> Đổi ô lưu</button>
+        <button class="btn ghost small btn-block" data-action="open-help"><span class="side-han">指</span> Cẩm nang chưởng quầy</button>
+        <button class="btn ghost small btn-block" data-action="ask-new-game"><span class="side-han">新</span> Ván mới</button>
+        <p class="side-note">Tự động lưu vào ô đang chọn.<br>Chơi offline · bản 3.0</p>
+      </div>
+    </aside>
+    <div class="main">
+      <header id="topbar" class="topbar"></header>
+      <main id="view" class="view" aria-live="polite"></main>
+      <footer class="app-foot">
+        <span>Thương Lộ · mô phỏng kinh doanh phong cách Đường triều</span>
+        <span class="foot-han" aria-hidden="true">商倉運樓酒帳</span>
+      </footer>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">Trò chơi cần bật JavaScript để hoạt động. Hãy bật JavaScript rồi tải lại trang.</div>
+  </noscript>
+
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+  <script src="sim.js"></script>
+  <script src="core.js"></script>
+  <script src="views-trade.js"></script>
+  <script src="views-rest.js"></script>
+  <script src="views-meta.js"></script>
+  <script src="views-side.js"></script>
+</body>
+</html>

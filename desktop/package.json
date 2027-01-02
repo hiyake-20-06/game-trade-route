@@ -1,0 +1,10 @@
+{
+  "name": "thuong-lo",
+  "productName": "Thuong Lo 2.0",
+  "version": "2.0.0",
+  "description": "Thuong Lo 2.0 - game quan ly thuong mai luong thuc va tuu lau thoi Duong, choi offline",
+  "main": "main.cjs",
+  "private": true,
+  "author": "Thuong Lo",
+  "license": "UNLICENSED"
+}

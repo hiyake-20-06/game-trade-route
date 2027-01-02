@@ -1,0 +1,7 @@
+# Bản build desktop và tệp nén phát hành (tải lên GitHub Releases, không đưa vào Git)
+release/
+desktop/node_modules/
+node_modules/
+*.log
+Thumbs.db
+.DS_Store
